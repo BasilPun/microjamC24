@@ -44,20 +44,15 @@ public:
         _chosen_game = chosen_game;
     }
 
-    void set_initial_amount_of_games(int amount){
-        //set games completed to this amount. games completed in game_scene
-    }
-
     [[nodiscard]] int chosen_game() {
         return _chosen_game;
     }
 
     void update();
 
-    //setters and getters for completed games.
+    // Setter and getter for amount of games played.
     void set_amount_of_games(int custom_amount_of_games);
     int get_amount_of_games();
-    //edge cases reset
 private:
     bn::sprite_text_generator _text_generator;
     bn::sprite_text_generator _small_text_generator;
